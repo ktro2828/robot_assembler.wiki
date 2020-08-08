@@ -3,7 +3,7 @@ Welcome to the robot_assembler wiki!
 ```
 $ emacs -nw
 ```
-M-x shell でターミナルモードに変更後、`roseus`起動
+turn into terminal-mode with M-x shell, then launch `roseus`
 ```
 $ roseus
 ```
